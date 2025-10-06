@@ -1,0 +1,18 @@
+Cột 7 (phải nhất): 1 − 1 = 0
+
+Cột 6: 1 − 1 = 0
+
+Cột 5: 0 − 0 = 0
+
+Cột 4: 1 − 1 = 0
+
+Cột 3: 0 − 1 → không trừ được, phải mượn 1 từ cột 2.
+
+Cột 2 từ 1 thành 0
+
+Cột 3 trở thành 10 − 1 = 1
+
+Cột 2: Sau khi cho mượn, còn 0 − 0 = 0
+
+Cột 1 (trái nhất): 1 − 1 = 0
+-> 10000

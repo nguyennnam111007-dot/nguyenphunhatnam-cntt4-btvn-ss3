@@ -1,0 +1,47 @@
+Dữ liệu ban đầu:
+
+DATA = 11010010
+KEY  = 01011011
+IV   = 00110110
+TEMPLATE = 11110000
+
+
+Bước 1: Tạo EXTENDED_KEY
+
+   01011011
++  00110110
+-----------
+   10001001
+
+
+EXTENDED_KEY = 10001001
+
+Bước 2: Mã hóa Lớp 1 (XOR)
+
+   11010010
+XOR 10001001
+------------
+   01011011
+
+
+ENCRYPTED_DATA = 01011011
+
+Bước 3: Tạo MASK (NOT và AND)
+
+KEY       = 01011011
+NOT(KEY)  = 10100100
+TEMPLATE  = 11110000
+AND ------ 
+MASK      = 10100000
+
+
+MASK = 10100000
+
+Bước 4: Mã hóa Lớp 2 (OR)
+
+   01011011
+OR 10100000
+-----------
+   11111011
+
+Kết quả cuối cùng (FINAL_DATA) = 11111011

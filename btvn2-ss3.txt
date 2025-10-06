@@ -1,0 +1,32 @@
+Cột 16 (phải nhất): 1 + 1 = 0 → ghi 0, nhớ 1
+
+Cột 15: 0 + 1 + nhớ 1 = 0 → ghi 0, nhớ 1
+
+Cột 14: 1 + 1 + nhớ 1 = 1 → ghi 1, nhớ 1
+
+Cột 13: 1 + 1 + nhớ 1 = 1 → ghi 1, nhớ 1
+
+Cột 12: 1 + 0 + nhớ 1 = 0 → ghi 0, nhớ 1
+
+Cột 11: 1 + 1 + nhớ 1 = 1 → ghi 1, nhớ 1
+
+Cột 10: 0 + 1 + nhớ 1 = 0 → ghi 0, nhớ 1
+
+Cột 9: 1 + 1 + nhớ 1 = 1 → ghi 1, nhớ 1
+
+Cột 8: 0 + 1 + nhớ 1 = 0 → ghi 0, nhớ 1
+
+Cột 7: 1 + 1 + nhớ 1 = 1 → ghi 1, nhớ 1
+
+Cột 6: 1 + 0 + nhớ 1 = 0 → ghi 0, nhớ 1
+
+Cột 5: 0 + 0 + nhớ 1 = 1 → ghi 1, nhớ 0
+
+Cột 4: 1 + 1 = 0 → ghi 0, nhớ 1
+
+Cột 3: 1 + 1 + nhớ 1 = 1 → ghi 1, nhớ 1
+
+Cột 2: 0 + 1 + nhớ 1 = 0 → ghi 0, nhớ 1
+
+Cột 1 (trái nhất): 1 + 1 + nhớ 1 = 1 → ghi 1, nhớ 1
+-> 11010000110101100

@@ -1,0 +1,2 @@
+chuyển các số sang hệ thập phân ta được : 877−695+157=339
+Đảo ngược số 339 sang hệ nhị phân -> 101010011

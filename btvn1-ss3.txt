@@ -1,0 +1,23 @@
+Cột 1 (phải nhất):
+1 + 1 = 10 (viết 0, nhớ 1)
+
+Cột 2:
+1 + 1 = 0, cộng thêm 1 nhớ = 1 (viết 1, nhớ 1)
+
+Cột 3:
+1 + 1 = 0, cộng thêm 1 nhớ = 1 (viết 1, nhớ 1)
+
+Cột 4:
+0 + 1 = 1, cộng thêm 1 nhớ = 0 (viết 0, nhớ 1)
+
+Cột 5:
+1 + 1 = 0, cộng thêm 1 nhớ = 1 (viết 1, nhớ 1)
+
+Cột 6:
+1 + 0 = 1, cộng thêm 1 nhớ = 0 (viết 0, nhớ 1)
+
+Cột 7 (trái nhất):
+1 + 1 = 0, cộng thêm 1 nhớ = 1 (viết 1, nhớ 1)
+
+Cột nhớ cuối cùng: còn 1 → ghi thêm 1 ở đầu.
+11001010
